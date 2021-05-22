@@ -53,6 +53,8 @@ deepstream-app -help
 ```
 導入したPATHを確認する  
 `which deepstream-app`
+aptサーバーからの導入した場合は下記のPATHにSDKがインストールされています  
+`/opt/nvidia/deepstream/deepstream-5.1/`
 
 
 ## サンプルアプリ
