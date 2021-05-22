@@ -36,9 +36,9 @@ sudo cp /usr/local/lib/librdkafka* /opt/nvidia/deepstream/deepstream-5.1/lib
 
 Deepstream SDKのインストール(aptサーバーからインストールする場合)  
 下記のファイルを書き換えて参照先のサーバーの設定を変更する  
-`sudo vi /etc/apt/sources.list.d/nvidia-l4t-apt-source.list`
-下記の記述のように変更し保存する
-`deb https://repo.download.nvidia.com/jetson/common r32.5 main`
+`sudo vi /etc/apt/sources.list.d/nvidia-l4t-apt-source.list`  
+下記の記述のように変更し保存する  
+`deb https://repo.download.nvidia.com/jetson/common r32.5 main`  
 aptサーバーからインストール
 ```
 sudo apt update
