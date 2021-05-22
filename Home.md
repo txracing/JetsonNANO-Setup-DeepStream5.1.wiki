@@ -22,6 +22,29 @@ libgstrtspserver-1.0-0 \
 libjansson4=2.11-1
 ```
 
+kafkaのインストール
+```
+git clone https://github.com/edenhill/librdkafka.git
+cd librdkafka
+git reset --hard 7101c2310341ab3f4675fc565f64f0967e135a6a
+./configure
+make
+sudo make install
+sudo mkdir -p /opt/nvidia/deepstream/deepstream-5.1/lib
+sudo cp /usr/local/lib/librdkafka* /opt/nvidia/deepstream/deepstream-5.1/lib
+```
+
+Deepstream SDKのインストール(aptサーバーからインストールする場合)
+下記のファイルを書き換えて参照先のサーバーの設定を変更する
+`sudo vi /etc/apt/sources.list.d/nvidia-l4t-apt-source.list`
+下記の記述のように変更し保存する
+`deb https://repo.download.nvidia.com/jetson/common r32.5 main`
+aptサーバーからインストール
+```
+sudo apt update
+sudo apt install deepstream-5.1
+```
+
 ## サンプルアプリ
 
 # コンテナを使用する場合
