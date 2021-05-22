@@ -46,6 +46,12 @@ sudo apt update
 sudo apt install deepstream-5.1
 ```
 
+導入したバージョンとヘルプを確認すること
+```
+deepstream-app -v
+deepstream-app -help
+```
+
 ## サンプルアプリ
 
 # コンテナを使用する場合
