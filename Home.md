@@ -8,7 +8,7 @@ Welcome to the JetsonNANO-Setup-DeepStream5.1 wiki!
 # コンテナでの実行ではない場合
 
 ## 作業手順
-必要なパッケージのインストール
+### 必要なパッケージのインストール
 ```
 sudo apt install \
 libssl1.0.0 \
@@ -22,7 +22,7 @@ libgstrtspserver-1.0-0 \
 libjansson4=2.11-1
 ```
 
-kafkaのインストール
+### kafkaのインストール
 ```
 git clone https://github.com/edenhill/librdkafka.git
 cd librdkafka
@@ -34,7 +34,7 @@ sudo mkdir -p /opt/nvidia/deepstream/deepstream-5.1/lib
 sudo cp /usr/local/lib/librdkafka* /opt/nvidia/deepstream/deepstream-5.1/lib
 ```
 
-Deepstream SDKのインストール(aptサーバーからインストールする場合)  
+### Deepstream SDKのインストール(aptサーバーからインストールする場合)  
   
 下記のファイルを書き換えて参照先のサーバーの設定を変更する  
 `sudo vi /etc/apt/sources.list.d/nvidia-l4t-apt-source.list`  
