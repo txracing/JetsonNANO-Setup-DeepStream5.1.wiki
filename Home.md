@@ -51,6 +51,9 @@ sudo apt install deepstream-5.1
 deepstream-app -v
 deepstream-app -help
 ```
+導入したPATHを確認する  
+`which deepstream-app`
+
 
 ## サンプルアプリ
 
